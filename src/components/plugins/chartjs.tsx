@@ -13,7 +13,9 @@ import { type Theme, useTheme } from "@/hooks/use-theme";
 
 const setDefaults = (theme: Theme) => {
   Chart.defaults.color = theme["gray-600"];
-  Chart.defaults.borderColor = color(theme.black).alpha(0.1).rgbString();
+  Chart.defaults.borderColor = color(theme.black)
+    .alpha(0.1)
+    .rgbString() as string;
 };
 
 Chart.defaults.font.family =
