@@ -6,8 +6,8 @@ import stats from "@/data/stats.json";
 export const site = {
   // Your app's address: social previews need an absolute URL for public/og-image.png
   url: "https://nextjs-demo-mit.adminkit.io",
-  title: "AdminKit Demo",
-  slogan: "Next.js Admin Template",
+  title: "AdminKit Next.js Demo",
+  slogan: "Free Bootstrap 5 Admin Dashboard",
   description:
     "Responsive Admin & Dashboard Template based on Next.js and Bootstrap 5",
   author: "AdminKit",

@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Demo title: "AdminKit Next.js Demo - Free Bootstrap 5 Admin Dashboard" on the homepage and "<page> | AdminKit Next.js Demo" on the other pages, so search results name the Next.js edition. The footer's AdminKit link goes to https://adminkit.io/nextjs/.
 - Upgrade to Next.js v16.5.1
 - Upgrade to Bootstrap v5.3.9
 - Upgrade dependencies
